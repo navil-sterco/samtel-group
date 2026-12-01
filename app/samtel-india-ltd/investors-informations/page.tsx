@@ -75,10 +75,10 @@ export default function Page() {
                   <Link href="/investors-informations">{"Annual Reports"}</Link>
                 </li>
                 <li className="tab-item" data-category="naval">
-                  <Link href="/financial-results">{"Financial Results"}</Link>
+                  <Link href="/samtel-india-ltd/financial-results">{"Financial Results"}</Link>
                 </li>
                 <li className="tab-item" data-category="land">
-                  <Link href="/intimation-to-stock-exchange">
+                  <Link href="/samtel-india-ltd/intimation-to-stock-exchange">
                     {"Intimation to Stock Exchange"}
                   </Link>
                 </li>
@@ -698,7 +698,7 @@ export default function Page() {
                     <div className="row">
                       <div className="col-lg-12 text-center">
                      <Link
-                      href="/company-informations"
+                      href="/samtel-india-ltd/company-informations"
                       className="cta-btn1"
                     >Company Information</Link>
 
