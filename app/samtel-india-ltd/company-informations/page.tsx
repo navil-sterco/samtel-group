@@ -56,7 +56,7 @@ export default function Page() {
             <div className="prodcut-nav">
               <ul>
                 <li className="tab-item active">
-                  <Link href="/company-informations">
+                  <Link href="/samtel-india-ltd/company-informations">
                     {"Registered Office Address/Details"}
                   </Link>
                 </li>
@@ -194,7 +194,7 @@ export default function Page() {
                     <div className="row">
                       <div className="col-lg-12 text-center">
                      <Link
-                      href="/investors-informations"
+                      href="/samtel-india-ltd/investors-informations"
                       className="cta-btn1"
                     >Investors Information</Link>
 
