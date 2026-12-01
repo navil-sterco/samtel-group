@@ -69,7 +69,7 @@ export default function Page() {
             <div className="prodcut-nav">
               <ul>
                 <li className="tab-item " data-category="airborne">
-                  <Link href="/samtel-india-ltd/investors-informations">{"Annual Reports"}</Link>
+                  <Link href="/samtel-india-ltd/investors-information">{"Annual Reports"}</Link>
                 </li>
                 <li className="tab-item" data-category="naval">
                   <Link href="/financial-results">{"Financial Results"}</Link>
