@@ -1,7 +1,7 @@
 import Link from "next/link";
 import FinancialYearFilter from "@/components/FinancialYearFilter";
 
-export const metadata = { title: "Investors Informations" };
+export const metadata = { title: "Investors Information" };
 
 export default function Page() {
   return (
@@ -24,7 +24,7 @@ export default function Page() {
                   } as React.CSSProperties
                 }
               >
-                {"Investors Informations"}
+                {"Investors Information"}
               </h1>
               <blockquote
                 className="fade-up"
@@ -32,7 +32,7 @@ export default function Page() {
                 data-duration="1.4"
               >
                 {
-                  "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text"
+                  "Samtel India Limited (SIL) was incorporated on 28.06.1981 under the Indian Companies Act, 1956. SIL is a listed company and its equity shares are listed at BSE Ltd. "
                 }
               </blockquote>
             </div>
@@ -59,7 +59,7 @@ export default function Page() {
                   <Link href="#">{"Investors"}</Link>
                 </li>
                 <li className="breadcrumb-item active" aria-current="page">
-                  {"Investors Informations"}
+                  {"Investors Information"}
                 </li>
               </ol>
             </nav>
@@ -692,6 +692,25 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+                <section className="investor-btn">
+                  <div className="container">
+                    <div className="row">
+                      <div className="col-lg-12 text-center">
+                     <Link
+                      href="/company-informations"
+                      className="cta-btn1"
+                    >Company Information</Link>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </section>
+
+
     </>
   );
 }

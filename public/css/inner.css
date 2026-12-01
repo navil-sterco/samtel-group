@@ -613,6 +613,9 @@ padding-block: 4rem 10rem;
     width: 25rem;
     text-align: center;
 }
+.investor-btn {
+    padding-block: 0 7rem;
+}
 
 @media (max-width:1399px) {
 .business_list_reve .business_text::before {
