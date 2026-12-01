@@ -41,16 +41,17 @@ export default function Header() {
                    <li className="site_dropdown">
                   <Link href="/samtel-india-ltd">{"Samtel India Limited"}</Link>
                   <ul className="site_dropdown_menu">
+                      <li>
+                      <Link href="/company-informations">
+                        {"Company Information"}
+                      </Link>
+                    </li>
                     <li>
                       <Link href="/investors-informations">
-                        {" Investors Informations"}
+                        {" Investors Information"}
                       </Link>
                     </li>
-                    <li>
-                      <Link href="/company-informations">
-                        {"Company Informations"}
-                      </Link>
-                    </li>
+                  
                   </ul>
                 </li>
                 {/* <li className="site_dropdown">

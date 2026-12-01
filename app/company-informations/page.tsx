@@ -1,5 +1,5 @@
 import Link from "next/link";
-export const metadata = { title: "Company Informations" };
+export const metadata = { title: "Company Information" };
 export default function Page() {
   return (
     <>
@@ -8,7 +8,7 @@ export default function Page() {
           <div className="col-lg-10 mx-auto">
             <div className="inner-text">
               <h1 className="fade-up" data-delay="0.3" data-duration="1">
-                {"Company Informations"}
+                {"Company Information"}
               </h1>
               <blockquote
                 className="fade-up"
@@ -16,7 +16,7 @@ export default function Page() {
                 data-duration="1.4"
               >
                 {
-                  "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text"
+                  "Samtel India Ltd. was set up in 1981 to manufacture picture tubes for black & white televisions. However, due to change in technology and advent of new age televisions, the Company closed all its television picture tube manufacturing units."
                 }
               </blockquote>
             </div>
@@ -43,7 +43,7 @@ export default function Page() {
                   <Link href="#">{"Investors"}</Link>
                 </li>
                 <li className="breadcrumb-item active" aria-current="page">
-                  {"Company Informations"}
+                  {"Company Information"}
                 </li>
               </ol>
             </nav>
@@ -189,6 +189,23 @@ export default function Page() {
           </div>
         </div>
       </section>
+     <section className="investor-btn">
+                  <div className="container">
+                    <div className="row">
+                      <div className="col-lg-12 text-center">
+                     <Link
+                      href="/investors-informations"
+                      className="cta-btn1"
+                    >Investors Information</Link>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </section>
+
     </>
   );
 }
