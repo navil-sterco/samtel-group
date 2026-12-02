@@ -88,14 +88,14 @@ export default function Page() {
                 <div className="fade-up cta-box"  data-delay="0.4" data-duration="1.8">
                       <div className="cta-btn">
                          <Link
-                  href="/samtel-india-ltd/company-informations"> Company Information
+                  href="/samtel-india-ltd/company-information"> Company Information
                 
                 </Link>
                         </div>     
 
                             <div className="cta-btn">
                          <Link
-                  href="/samtel-india-ltd/investors-informations"> Investor Information
+                  href="/samtel-india-ltd/investors-information"> Investor Information
                 
                 </Link>
                         </div>  

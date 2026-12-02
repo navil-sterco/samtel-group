@@ -189,10 +189,10 @@ export default function Footer() {
                 <span className="menu-arrow">{"\u203a"}</span>
               </button>
               <div className="submenu">
-                <Link href="/samtel-india-ltd/investors-informations">
+                <Link href="/samtel-india-ltd/investors-information">
                   {"Investors Informations"}
                 </Link>
-                <Link href="/samtel-india-ltd/company-informations">
+                <Link href="/samtel-india-ltd/company-information">
                   {"Company Informations"}
                 </Link>
               </div>
