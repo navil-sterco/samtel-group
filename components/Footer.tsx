@@ -42,7 +42,7 @@ export default function Footer() {
                     <Link href="/business">{"Business "}</Link>
                   </li>
                   <li>
-                    <Link href="/investors-informations">{"Investors"}</Link>
+                    <Link href="/investor-information">{"Investors"}</Link>
                   </li>
                   <li>
                     <Link href="https://samtel.vercel.app/careers" target="_blank">
@@ -189,8 +189,8 @@ export default function Footer() {
                 <span className="menu-arrow">{"\u203a"}</span>
               </button>
               <div className="submenu">
-                <Link href="/samtel-india-ltd/investors-information">
-                  {"Investors Informations"}
+                <Link href="/samtel-india-ltd/investor-information">
+                  {"Investor Information"}
                 </Link>
                 <Link href="/samtel-india-ltd/company-information">
                   {"Company Informations"}

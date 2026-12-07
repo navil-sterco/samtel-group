@@ -1,5 +1,5 @@
 import Link from "next/link";
-export const metadata = { title: "Investors Informations" };
+export const metadata = { title: "Investor Information" };
 export default function Page() {
   return (
     <>
@@ -21,7 +21,7 @@ export default function Page() {
                   } as React.CSSProperties
                 }
               >
-                {"Investors Informations"}
+                {"Investor Information"}
               </h1>
               <blockquote
                 className="fade-up"
@@ -69,7 +69,7 @@ export default function Page() {
             <div className="prodcut-nav">
               <ul>
                 <li className="tab-item " data-category="airborne">
-                  <Link href="/samtel-india-ltd/investors-information">{"Annual Reports"}</Link>
+                  <Link href="/samtel-india-ltd/investor-information">{"Annual Reports"}</Link>
                 </li>
                 <li className="tab-item" data-category="naval">
                   <Link href="/financial-results">{"Financial Results"}</Link>

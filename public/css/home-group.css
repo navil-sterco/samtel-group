@@ -1,4 +1,12 @@
 /*home banner text css start here*/
+/* .banner-bg{
+    background-image: url(../images/bg9.webp);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+} */
+
 .home_banner {
     position: relative;
     display: grid;
