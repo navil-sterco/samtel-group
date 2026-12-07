@@ -1,7 +1,7 @@
 import Link from "next/link";
 import FinancialYearFilter from "@/components/FinancialYearFilter";
 
-export const metadata = { title: "Investors Information" };
+export const metadata = { title: "Investor Information" };
 
 export default function Page() {
   return (
@@ -24,7 +24,7 @@ export default function Page() {
                   } as React.CSSProperties
                 }
               >
-                {"Investors Information"}
+                {"Investor Information"}
               </h1>
               <blockquote
                 className="fade-up"
@@ -59,7 +59,7 @@ export default function Page() {
                   <Link href="#">{"Investors"}</Link>
                 </li>
                 <li className="breadcrumb-item active" aria-current="page">
-                  {"Investors Information"}
+                  {"Investor Information"}
                 </li>
               </ol>
             </nav>
@@ -72,7 +72,7 @@ export default function Page() {
             <div className="prodcut-nav">
               <ul>
                 <li className="tab-item active" data-category="airborne">
-                  <Link href="/investors-informations">{"Annual Reports"}</Link>
+                  <Link href="/investor-information">{"Annual Reports"}</Link>
                 </li>
                 <li className="tab-item" data-category="naval">
                   <Link href="/samtel-india-ltd/financial-result">{"Financial Results"}</Link>

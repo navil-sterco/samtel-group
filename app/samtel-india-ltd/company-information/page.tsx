@@ -194,9 +194,9 @@ export default function Page() {
                     <div className="row">
                       <div className="col-lg-12 text-center">
                      <Link
-                      href="/samtel-india-ltd/investors-information"
+                      href="/samtel-india-ltd/investor-information"
                       className="cta-btn1"
-                    >Investors Information</Link>
+                    >Investor Information</Link>
 
                       </div>
 

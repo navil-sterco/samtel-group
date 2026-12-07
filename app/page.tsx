@@ -4,6 +4,7 @@ export const metadata = { title: "Samtel Group" };
 export default function Page() {
   return (
     <>
+    <div className="banner-bg">
       <section className="home_banner2">
         <div className="banner_caption">
           <div className="container-group">
@@ -69,6 +70,7 @@ export default function Page() {
           </div>
         </div>
       </section>
+  
       <section className="home_line">
         <div className="down_btn">
           <div className="line-section">
@@ -78,6 +80,7 @@ export default function Page() {
           </div>
         </div>
       </section>
+          </div>
       <section className="who_we">
         <div className="container">
           <div className="font_title">

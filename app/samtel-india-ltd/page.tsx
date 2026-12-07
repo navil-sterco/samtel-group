@@ -95,7 +95,7 @@ export default function Page() {
 
                             <div className="cta-btn">
                          <Link
-                  href="/samtel-india-ltd/investors-information"> Investor Information
+                  href="/samtel-india-ltd/investor-information"> Investor Information
                 
                 </Link>
                         </div>  
