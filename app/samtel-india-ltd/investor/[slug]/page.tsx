@@ -64,7 +64,7 @@ export default async function Page({ params }: Props) {
                                     <Link href="/">{"Home"}</Link>
                                 </li>
                                 <li className="breadcrumb-item">
-                                    <Link href={`/samtel-india-ltd/investor/${types[0].slug}`}>{"Investors"}</Link>
+                                       <Link href="/samtel-india-ltd">{"Samtel India Limited"}</Link>
                                 </li>
                                 <li className="breadcrumb-item active" aria-current="page">
                                     {type.name}
