@@ -127,7 +127,6 @@
 display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 2rem 2rem;
-    margin-bottom: 3rem;
 }
 .anul_grid.quarterly-results .year-title{
         grid-column: 1 / -1;
@@ -152,7 +151,7 @@ display: grid;
 }
 
 .quarterly-bx {
-    margin-block: 3rem;
+    margin-block: 2rem 0;
 }
 .quarterly-txt {
 
@@ -177,11 +176,14 @@ display: grid;
 .quarterly-list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 3rem 2rem;
+    gap: 0rem 2rem;
 }
 
 .quarterly-list .anul_grid{
     grid-template-columns: repeat(1, 1fr);
+}
+.quarterly{
+    margin-top: 4rem;
 }
 
 
