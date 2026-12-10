@@ -115,7 +115,7 @@ export default async function Page({ params }: Props) {
                 <div className="container">
                     <div className="row">
                         <div className="col-lg-12 text-center">
-                            <Link href="/samtel-india-ltd/nvestor/annual-reports" className="cta-btn1">
+                            <Link href="/samtel-india-ltd/investor/annual-reports" className="cta-btn1">
                                 Investor Information
                             </Link>
                         </div>
