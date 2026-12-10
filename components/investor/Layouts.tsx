@@ -21,7 +21,7 @@ export function Quarterly({ items }: { items: InvestorItem[] }) {
       {groupByYear(items).map(([fy, list]) => (
         <div key={fy} className="quarterly fade-up" data-delay="0.3" data-duration="1" data-year={fy}>
           <h4 className="year-title">{fy}</h4>
-          {chunk(groupByQuarter(list), 2).map((row, r) => (
+          {chunk(groupByQuarter(list), 4).map((row, r) => (
             <div key={r} className="quarterly-list">
               {row.map(({ quarter, docs }) => (
                 <div key={quarter} className="quarterly-bx">
