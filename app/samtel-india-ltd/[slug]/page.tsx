@@ -28,6 +28,7 @@ export default async function Page({ params }: Props) {
     if (!type) notFound();
 
     const Content = layouts[type.layout] ?? PdfList;
+    const hasContent = type.layout === "notice" ? items.some((i) => i.editor) : items.length > 0;
 
     return (
         <>
@@ -97,7 +98,15 @@ export default async function Page({ params }: Props) {
                                 <h3 className="fade-up" data-delay="0.3" data-duration="1">
                                     {type.name}
                                 </h3>
-                                <Content items={items} />
+                                {hasContent ? (
+                                    <Content items={items} />
+                                ) : (
+                                    <div className="notice-text">
+                                        <p className="fade-up" data-delay="0.3" data-duration="1">
+                                            Coming soon...
+                                        </p>
+                                    </div>
+                                )}
                             </div>
                         </div>
                     </div>
