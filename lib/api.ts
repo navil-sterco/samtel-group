@@ -1,6 +1,6 @@
 const BASE = process.env.API_BASE_URL;
 
-export async function apiGet<T>(path: string, revalidate = 30): Promise<T | null> {
+export async function apiGet<T>(path: string, revalidate = 0): Promise<T | null> {
   if (!BASE) {
     console.error("API_BASE_URL is not set");
     return null;
