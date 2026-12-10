@@ -64,7 +64,7 @@ export default async function Page({ params }: Props) {
                                     <Link href="/">{"Home"}</Link>
                                 </li>
                                 <li className="breadcrumb-item">
-                                    <Link href={`/samtel-india-ltd/${types[0].slug}`}>{"Investors"}</Link>
+                                    <Link href={`/samtel-india-ltd/investor/${types[0].slug}`}>{"Investors"}</Link>
                                 </li>
                                 <li className="breadcrumb-item active" aria-current="page">
                                     {type.name}
@@ -82,7 +82,7 @@ export default async function Page({ params }: Props) {
                             <ul>
                                 {types.map((t) => (
                                     <li key={t.slug} className={`tab-item ${t.slug === slug ? "active" : ""}`}>
-                                        <Link href={`/samtel-india-ltd/${t.slug}`}>{t.name}</Link>
+                                        <Link href={`/samtel-india-ltd/investor/${t.slug}`}>{t.name}</Link>
                                     </li>
                                 ))}
                             </ul>

@@ -47,7 +47,7 @@ export default function Header() {
                       </Link>
                     </li>
                     <li>
-                      <Link href="/samtel-india-ltd/annual-reports">
+                      <Link href="/samtel-india-ltd/investor/annual-reports">
                         {" Investor Information"}
                       </Link>
                     </li>
