@@ -131,6 +131,7 @@ display: grid;
 .anul_grid.quarterly-results .year-title{
         grid-column: 1 / -1;
     width: 100%;
+    margin-top: 3rem;
 }
  .year-title{
     font: var(--font-32);
