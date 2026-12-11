@@ -227,7 +227,7 @@ display: grid;
 
 }
 .shareholder-text{
-    margin-bottom: 3rem;
+    margin-bottom: rem;
 }
 .shareholder-text blockquote {
     margin-bottom: 1rem;
@@ -239,6 +239,7 @@ display: grid;
 @media (min-width: 769px) {
     .accordion-header { display: none; }
     .prodcut-nav { display: block; }
+
 }
 
 
@@ -313,6 +314,9 @@ display: grid;
     .filter-new select {
     width: auto;
     }
+        .pro_tab {
+    overflow: hidden;
+}
 
 }
 
