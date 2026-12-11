@@ -186,8 +186,52 @@ display: grid;
 .quarterly{
     margin-top: 4rem;
 }
+.board-box{
+    margin-top: 3rem;
+}
+.board-box h5{
+        font: var(--font-24);
+    color: var(--color-23);
+    font-weight: 300;
+    padding-inline: 0 7rem;
+    margin-bottom: 1rem;
+    line-height: 1.43;
+}
+.table>:not(caption)>*>* {
+    padding: 1.2rem;
+}
+.notice-text p a{
+    color: var(--color-23);
+    text-decoration: none;
+}
+.notice-text p strong{
+    font-weight: 600;
+}
+.kmp-detail{
+    margin-top: 3rem;
+}
+.kmp-detail h4{
+    font: var(--font-24);
+    color: var(--color-23);
+    font-weight: 300;
+    padding-inline: 0 7rem;
+    margin-bottom: 1rem;
+    line-height: 1.43;
+}
+.table-bordered>:not(caption)>*>* a{
+    color: var(--color-23);
+    text-decoration: none;
+}
+.board-box blockquote{
+        margin-bottom: 2rem;
 
-
+}
+.shareholder-text{
+    margin-bottom: 3rem;
+}
+.shareholder-text blockquote {
+    margin-bottom: 1rem;
+}
 
 
 
