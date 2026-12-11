@@ -6,10 +6,17 @@ export type CompanyTab = {
     name: string;
 };
 
+export type CompanyFile = {
+    name: string | null;
+    pdf: string | null;
+    display_order: number;
+};
+
 export type CompanyData = {
     'company-info-category': string | null;
     title: string | null;
     details: string | null;
+    files: CompanyFile[];
 };
 
 type ApiResponse = {
