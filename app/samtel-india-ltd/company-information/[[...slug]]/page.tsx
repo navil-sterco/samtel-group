@@ -8,13 +8,16 @@ type Props = { params: Promise<{ slug?: string[] }> };
 
 export default async function Page({ params }: Props) {
     const { slug } = await params;
-    console.log("PAGE HIT, slug =", slug);   
+    console.log("PAGE HIT, slug =", slug);
     const res = await getCompanyInfo(slug?.[0]);
-     console.log("API RESULT =", res ? "ok" : "null");   
+    console.log("API RESULT =", res);
     if (!res) notFound();
 
     const { tabs, active, data } = res;
     const activeTab = tabs.find((t) => t.id === active);
+
+    const hasDetails = !!data?.details;
+    const hasFiles = !!data?.files && data.files.length > 0;
 
     return (
         <>
@@ -91,22 +94,49 @@ export default async function Page({ params }: Props) {
                                     {activeTab?.name}
                                 </h3>
 
-                                {data?.details ? (
-                                    data.details.includes("notice-text") ? (
-                                        <div dangerouslySetInnerHTML={{ __html: data.details }} />
+
+                                {/* Text from the editor */}
+                                {hasDetails &&
+                                    (data!.details!.includes("notice-text") ? (
+                                        <div dangerouslySetInnerHTML={{ __html: data!.details! }} />
                                     ) : (
                                         <div
                                             className="notice-text"
-                                            dangerouslySetInnerHTML={{ __html: data.details }}
+                                            dangerouslySetInnerHTML={{ __html: data!.details! }}
                                         />
-                                    )
-                                ) : (
+                                    ))}
+
+                                {/* PDF files, already sorted by display_order from the API */}
+                                {hasFiles && (
+                                    <div className="anul_grid quarterly-results fade-up" data-delay="0.3" data-duration="1">
+                                        {data!.files.map((f, i) => (
+                                            <div key={i} className="pdf-img">
+                                                <figure>
+                                                    <figcaption>
+                                                        <div className="pdf-text">
+                                                            <p>{f.name}</p>
+                                                        </div>
+                                                        <img src="/images/pdficon.svg" alt="PDF Icon" />
+                                                    </figcaption>
+                                                </figure>
+                                                <Link href={f.pdf || "#"} className="streched_link" target="_blank" rel="noopener"></Link>
+                                            </div>
+                                        ))}
+                                    </div>
+                                )}
+
+                                {/* Nothing for this tab */}
+                                {!hasDetails && !hasFiles && (
                                     <div className="notice-text">
                                         <p>Coming soon</p>
                                     </div>
                                 )}
+
+
                             </div>
                         </div>
+
+
                     </div>
                 </div>
             </section>
