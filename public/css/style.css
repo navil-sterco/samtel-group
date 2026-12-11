@@ -325,7 +325,7 @@ html { font-size: 45.5%; }
         font-size: 62.5%;
     }
 
-    p{font:var(--font-14)!important; line-height:1.4!important;}
+    /* p{font:var(--font-14)!important; line-height:1.4!important;} */
 
     .custom_list li{margin-bottom: 1.5rem;}
 }
