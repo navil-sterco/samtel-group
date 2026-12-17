@@ -1,4 +1,4 @@
-const BASE = 'https://project-demo.in/samtel-group-backend/api';
+const BASE = process.env.API_BASE_URL;
 
 export async function apiGet<T>(path: string, revalidate = 0): Promise<T | null> {
   if (!BASE) {
