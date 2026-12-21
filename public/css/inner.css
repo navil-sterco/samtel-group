@@ -18,7 +18,7 @@
 .products_systems_detail{
     padding-block: 4rem 10rem;
 }
-.products_systems_detail h3{font:var(--font-45);margin-bottom: 4rem;letter-spacing: -0.9px;font-weight:300; text-align: left;}
+.products_systems_detail h3{font:var(--font-28);margin-bottom: 3rem;letter-spacing: -0.9px;font-weight:300; text-align: left;color: var(--color-23);}
 /* .products_systems_detail  .product_item p{text-align: center;} */
 
 .products_systems_detail_grd { position: relative; width: 83.3333333333%; margin-inline: auto; display: grid; grid-template-columns: 0% 100%; align-items: start; }
@@ -166,11 +166,11 @@ display: grid;
     margin: 5rem 0 0 0;
 }
 .notice-text blockquote{
-        font: var(--font-28);
+        font: var(--font-24);
     color: var(--color-23);
     font-weight: 300;
     padding-inline: 0 7rem;
-    margin-bottom: 4rem;
+    margin-bottom: 2rem;
     line-height: 1.43;
 }
 
@@ -230,9 +230,19 @@ display: grid;
     margin-bottom: rem;
 }
 .shareholder-text blockquote {
-    margin-bottom: 1rem;
+    margin-bottom: 1rem;color: var(--color-c8);font-weight: 400;
 }
 
+.shareholder-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+.shareholder-list .shareholder-text{
+        background: #fff;
+    padding: 3rem;
+    border-radius: 1rem;
+}
 
 
 /* Desktop: Default Tabs view */
@@ -750,9 +760,13 @@ margin-bottom: 3rem;
     }
 
 }
-
-
-
-
-
-  
+.pro_tab p {
+    font: var(--font-18);
+    color: var(--color-23);
+    font-weight: 300;
+}
+.table thead tr th {
+    color: var(--color-23);
+}
+.new_tble{margin-top: 3rem;}
+.mrgn_tp{margin-top: 6rem;}
