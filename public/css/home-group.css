@@ -1102,7 +1102,7 @@ text-align: center;
 /* ================= RESPONSIVE ================= */
 @media(max-width: 1920px) {
     .home_banner2 {
-        padding-block: 18rem 0;
+        padding-block: 16rem 0;
     }
 }
 
@@ -1369,7 +1369,7 @@ text-align: center;
 /*home new css start*/
 .main-banner {
 overflow: hidden;
-    margin-top: 22rem;
+    margin-top: 17rem;
     position: relative;
     padding-block: 0 10rem;
 }
@@ -1489,6 +1489,9 @@ video{
         .banner-text {
         padding-left: 17rem;
     }
+    .main-banner {
+    margin-top: 15rem;
+}
 
 }
 
