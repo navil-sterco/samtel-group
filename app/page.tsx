@@ -5,7 +5,8 @@ export default function Page() {
   return (
     <>
     <div className="banner-bg">
-      <section className="home_banner2">
+
+      <section className="home_banner2 d-none">
         <div className="banner_caption">
           <div className="container-group">
             <div className="banner_title">
@@ -23,6 +24,31 @@ export default function Page() {
           </div>
         </div>
       </section>
+
+ <section className="home_banner2 main-banner">
+            <div className="container-full">
+                <div className="banner-list">
+
+                    <div className="banner-text">
+                        <h1>
+                            <span>50 Years</span> of partnering in India’s success story
+                        </h1>
+                        <p>
+                  "India’s Leading High-Technology Design, Development and Manufacturing"</p>
+
+                    </div>
+
+                    <div className="banner-slide">
+                               <video autoPlay muted loop playsInline>
+    <source src="images/video.mp4" type="video/mp4" />
+</video>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
       <section className="experiance_location">
         <div className="container">
           <div className="col-lg-10 mx-auto">
