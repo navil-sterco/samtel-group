@@ -34,7 +34,7 @@ export default function Page() {
                             <span>50 Years</span> of partnering in India’s success story
                         </h1>
                         <p>
-                  "India’s Leading High-Technology Design, Development and Manufacturing"</p>
+                  India’s Leading High-Technology Design, Development and Manufacturing</p>
 
                     </div>
 
